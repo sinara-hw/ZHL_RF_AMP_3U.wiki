@@ -1,6 +1,3 @@
-The carrier board provides very basic features like:
-
-The carrier board provides very basic features like:
 
 The carrier board provides very basic features like:
 
